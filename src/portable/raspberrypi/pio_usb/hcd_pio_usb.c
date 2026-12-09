@@ -92,7 +92,14 @@ bool hcd_port_connect_status(uint8_t rhport) {
   root_port_t *root = PIO_USB_ROOT_PORT(pio_rhport);
   port_pin_status_t line_state = pio_usb_bus_get_line_state(root);
 
-  return line_state != PORT_PIN_SE0;
+  if (line_state == PORT_PIN_SE0) {
+    root->connected = false;
+    root->suspended = true;
+    return false;
+  }
+
+  return true;
+  // return line_state != PORT_PIN_SE0;
 }
 
 tusb_speed_t hcd_port_speed_get(uint8_t rhport) {
