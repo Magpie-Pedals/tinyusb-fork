@@ -1,12 +1,10 @@
 TinyUSB (MAD Fork)
 =======
 
-|Sponsor| |License| |Build Status| |CircleCI Status| |Documentation Status| |Static Analysis| |Fuzzing Status| |Membrowse| |CodeRabbit| |Greptile|
+**This is a fork for MAD projects. Leave the master branch alone. Make a branch for any project referencing it that needs it. THANK YOU FOR YOUR ATTENTION TO THIS MATTER. ANALOG D WEAPON - PRESIDENT.**
 
 Overview
 --------
-
-This is a fork for MAD projects. LEave the master branch alone. Make a branch for any project referencing it that needs it. THANK YOU FOR YOUR ATTENTION TO THIS MATTER. ANALOG D WEAPON - PRESIDENT.
 
 .. figure:: docs/assets/logo.svg
    :alt: TinyUSB
